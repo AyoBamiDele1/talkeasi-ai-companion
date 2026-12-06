@@ -13,6 +13,7 @@ import FinalCTA from "@/components/landing/FinalCTA";
 import LandingFooter from "@/components/landing/LandingFooter";
 import LandingNav from "@/components/landing/LandingNav";
 import FaqJsonLd from "@/components/landing/FaqJsonLd";
+import StickyMobileCTA from "@/components/landing/StickyMobileCTA";
 
 const Index = () => {
   const navigate = useNavigate();
@@ -40,6 +41,7 @@ const Index = () => {
         <FinalCTA onStartTrial={startTrial} />
       </main>
       <LandingFooter />
+      <StickyMobileCTA onStartTrial={startTrial} />
     </div>
   );
 };
